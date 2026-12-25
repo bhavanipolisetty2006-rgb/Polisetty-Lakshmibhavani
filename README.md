@@ -1,44 +1,46 @@
 # Polisetty-Lakshmibhavani
-<h1 align="center">Hey, I'm Bhavani! 👋</h1>
+<h1 align="center">Bhavani Polisetty</h1>
 
-<div align="center">
+<h3 align="center">
+  Computer Science Engineering Student
+</h3>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Aspiring+Software+Developer;Exploring+AI+%26+Machine+Learning;Learning+Something+New+Every+Day)](https://git.io/typing-svg)
-
-</div>
-
----
-
-### 🌌 About Me
-
-- 🎓 Computer Science Engineering Student
-- 💻 Exploring the world of programming
-- 🤖 Interested in Artificial Intelligence & Machine Learning
-- 🌱 Currently learning Python and Java
-- 🚀 Believe in learning by building
-
-### ⚡ Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-### 🎯 My Current Focus
-
-- Strengthening programming fundamentals
-- Exploring AI & ML
-- Building practical projects
-- Improving problem-solving skills
-
-### 💫 My Philosophy
-
-> "Small steps every day lead to big achievements."
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=8B9CF6&center=true&vCenter=true&width=550&lines=Aspiring+Software+Developer;Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+and+Growing+Every+Day" />
+</p>
 
 ---
 
-<div align="center">
+## About
 
-### ✨ Thanks for visiting my profile! ✨
+I am a Computer Science Engineering student interested in software development and emerging technologies.
 
-</div>
+- Currently learning Python and Java
+- Exploring Artificial Intelligence and Machine Learning
+- Interested in solving real-world problems through technology
+- Continuously improving my programming and problem-solving skills
+
+## Technical Interests
+
+- Programming: Python, Java, C
+- Artificial Intelligence and Machine Learning
+- Data Structures and Algorithms
+- Web Development
+
+## Current Focus
+
+Developing strong programming fundamentals and working towards building practical projects.
+
+---
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=bhavanipolisetty2006-rgb&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavanipolisetty2006-rgb&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <sub>Always learning. Always building.</sub>
+</p>
