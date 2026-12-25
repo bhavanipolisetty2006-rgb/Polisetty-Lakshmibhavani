@@ -3,54 +3,43 @@
 
 # POISETTY LAKSHMI BHAVANI
 
-### Computer Science Engineering Student
+**Computer Science Engineering Student**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=1000&color=8B7CFF&center=true&vCenter=true&width=550&lines=Aspiring+Software+Developer;Exploring+Artificial+Intelligence+%26+ML;Learning+%2C+Building+%2C+Improving" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=9B8AFF&center=true&vCenter=true&width=500&lines=Aspiring+Software+Developer;Exploring+AI+%26+Machine+Learning;Always+Learning+and+Building" />
 
 </div>
 
 ---
 
-## About Me
+### About
 
-- CSE student passionate about technology and software development.
-- Interested in Artificial Intelligence and Machine Learning.
-- Currently improving my programming and problem-solving skills.
-- Focused on building practical projects and learning new technologies.
+I am a Computer Science Engineering student interested in software development and emerging technologies. I enjoy learning new concepts, improving my programming skills, and exploring real-world applications of technology.
 
-## Technical Skills
+### Technical Skills
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=python,java,c,html&theme=dark" />
 </p>
 
 **Database:** SQL
 
-## Currently Learning
+### Areas of Interest
 
 - Artificial Intelligence
 - Machine Learning
-- Data Structures and Algorithms
 - Software Development
+- Problem Solving
 
-## GitHub Statistics
+### Currently Learning
 
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=bhavanipolisetty2006-rgb&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavanipolisetty2006-rgb&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
-## Contribution Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhavanipolisetty2006-rgb&theme=tokyo-night&hide_border=true" width="100%" />
+- Machine Learning concepts
+- Data Structures and Algorithms
+- Building practical projects
 
 ---
 
 <div align="center">
 
-*Learning continuously. Building thoughtfully.*
+*Learning. Building. Growing.*
 
 </div>
