@@ -11,7 +11,6 @@ Computer Science Engineering student interested in software development, artific
 - Interests: Software Development and Problem Solving
 
 MOST USED LANGUAGES
-python , java
 
 <div align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavanipolisetty2006-rgb&layout=compact&langs_count=2&theme=tokyonight&hide_border=true&bg_color=080812&title_color=A78BFA&text_color=E2E8F0"/></div>TECHNOLOGIES
 
